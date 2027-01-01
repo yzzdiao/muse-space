@@ -23,3 +23,5 @@ compiler/build/
 .externalNativeBuild/
 .cxx/
 /app/release/
+
+!releases/*.apk

@@ -13,3 +13,10 @@ Notable modifications in Muse Space:
 - Stripped high-risk / non-essential permissions (SMS, Call Log, Location, Overlay, VPN, Package Install, All-Files Access, QUERY_ALL_PACKAGES)
 - Disabled upstream remote crash log uploading (LogSender) and periodic 30s/60s main-looper polling (CrashMonitor)
 - Removed Fake GPS / OSMDroid / floating joystick / Xposed bloat and added LRU icon caching, Google folder grouping, space switcher, and dark adaptive UI
+
+--------------------------------------------------------------------------------
+Repository mirror note (yzzdiao/muse-space)
+This repository mirrors the upstream Muse Space project for personal / commercial
+evaluation. All upstream Apache-2.0 license and attribution terms apply unchanged.
+Included prebuilt APK: releases/MuseSpace_1.1.0_release.apk (upstream v1.1.0,
+signed by upstream author certificate CN=MuseSpace).
